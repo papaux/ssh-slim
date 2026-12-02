@@ -4,9 +4,6 @@ on:
   push:
     branches: [master]
   pull_request:
-  schedule:
-    # Weekly rebuild to pick up upstream alpine and package updates
-    - cron: "0 4 * * 1"
   workflow_dispatch:
 
 permissions:
